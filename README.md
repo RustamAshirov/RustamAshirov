@@ -9,7 +9,6 @@
   <a href="https://discord.com/users/452922920642281472" target='_blank'><img src="https://img.shields.io/badge/Discord-x__pyc9__x-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://steamcommunity.com/id/327900915/" target='_blank'><img src="https://img.shields.io/badge/Steam-Profile-171A21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
   <a href="https://www.linkedin.com/in/rustam-ashirov-4718a3210/" target='_blank'><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/RustamAshirov" target='_blank'><img src="https://img.shields.io/badge/GitHub-RustamAshirov-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 </div>
@@ -62,7 +61,6 @@
 <div align="center">
 
 <p>
-  <a href="https://github.com/RustamAshirov" target='_blank'><img src="https://img.shields.io/badge/GitHub-RustamAshirov-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://t.me/xPyc9x" target='_blank'><img src="https://img.shields.io/badge/Telegram-@xPyc9x-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://discord.com/users/452922920642281472" target='_blank'><img src="https://img.shields.io/badge/Discord-x__pyc9__x-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://steamcommunity.com/id/327900915/" target='_blank'><img src="https://img.shields.io/badge/Steam-My%20Profile-171A21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
