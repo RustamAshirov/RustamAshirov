@@ -47,13 +47,13 @@
   <img src="https://streak-stats.demolab.com?user=RustamAshirov&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </div>
 
-## 🏆 GitHub Trophies
+<!-- ## 🏆 GitHub Trophies
 
 <div align="center">
   <a href="https://github.com/RustamAshirov">
     <img src="https://github-profile-trophy.vercel.app/?username=RustamAshirov&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies">
   </a>
-</div>
+</div> -->
 
 ---
 
@@ -72,4 +72,5 @@
 **Thanks for visiting my profile! ⭐**
 
 </div>
+
 
